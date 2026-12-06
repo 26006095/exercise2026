@@ -393,15 +393,15 @@ The `src/W09` folder contains the file input and output examples (Chapter 7, Fil
 
 Week 09 videos (Programming Essentials)
 ---------------------------------------
-Planned for Sat 5 Dec 2026. Links are added when the videos are published.
+Pull first (VS Code: Source Control > ... > Pull, or `git pull`), then open the file shown in the corner of the video. Published Sat 5 Dec 2026. W09E24 is for self-study.
 
 | Video | Files used | Try it answer (try first) |
 |---|---|---|
-| #41 Why Files? Writing Your First Text File | W09E01 to W09E05 | W09E27 |
-| #42 Reading Text Files: Lines, Numbers and CSV | W09E06 to W09E09 | W09E28 |
-| #43 Buffered I/O, try-with-resources and File Methods | W09E10 to W09E13 | W09E29 |
-| #44 Binary Files: Saving and Loading Data | W09E14 to W09E18 | W09E30 |
-| #45 The File Class, Modern Files API and an AI Check | W09E19 to W09E23, W09E25 (AI agent: the bug), W09E26 (the fix) | W09E31 |
+| [#41 Why Files? Writing Your First Text File](https://youtu.be/Zj7wih5RyfU) | W09E01 to W09E05 | W09E27 |
+| [#42 Reading Text Files: Lines, Numbers and CSV](https://youtu.be/vkb5lmU9V4Q) | W09E06 to W09E09 | W09E28 |
+| [#43 Buffered I/O, try-with-resources and File Methods](https://youtu.be/C15FC774Blo) | W09E10 to W09E13 | W09E29 |
+| [#44 Binary Files: Saving and Loading Data](https://youtu.be/jUVzYMYmkUk) | W09E14 to W09E18 | W09E30 |
+| [#45 The File Class, Modern Files API and an AI Check](https://youtu.be/TjCQad-4zZc) | W09E19 to W09E23, W09E25 (AI agent: the bug), W09E26 (the fix) | W09E31 |
 
 
 Summary of Week 10 (W10)
